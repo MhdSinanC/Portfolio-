@@ -1,5 +1,32 @@
 export const projectsData = [
   {
+    id: "zentra-ai-knowledge-base",
+    title: "Zentra — AI Knowledge Base",
+    subtitle: "Multi-Tenant RAG Knowledge Base Platform",
+    category: "Full Stack",
+    featured: true,
+    description: "A production-oriented, multi-tenant RAG platform where teams upload PDFs into isolated workspaces with RBAC and ask questions answered with SSE-streamed responses and page-level source citations.",
+    longDescription: "Architected with React 19, TypeScript, Express, and PostgreSQL + pgvector (HNSW). Features strict workspace-level tenant isolation and role-based access control (owner, admin, member), a resilient PDF ingestion pipeline with magic-byte validation, SHA-256 deduplication, and resumable async embedding, plus a swappable AI layer supporting both local Ollama and hosted Google Gemini APIs with Server-Sent Events (SSE) token streaming and clickable page-level source citations.",
+    tags: ["React 19", "TypeScript", "Node.js", "PostgreSQL", "pgvector", "Express", "Zod", "Gemini AI", "Ollama", "Tailwind CSS", "Docker"],
+    liveUrl: "https://zentra-ai-knowledge-base.vercel.app",
+    githubUrl: "https://github.com/MhdSinanC/Zentra--AI-Knowledge-Base",
+    metric: "Multi-tenant RAG with pgvector HNSW & SSE streaming",
+    gradient: "from-emerald-600/20 via-cyan-500/10 to-transparent",
+    architecture: [
+      "PostgreSQL 16 + pgvector (768-dim HNSW cosine index) enforcing strict workspace_id tenant isolation",
+      "Provider-agnostic AI abstraction supporting local Ollama (qwen2.5:3b) and Google Gemini APIs",
+      "Resilient PDF ingestion with %PDF- magic-byte check, SHA-256 deduplication, and unpdf page tracking",
+      "Server-Sent Events (SSE) token streaming with strict grounding & similarity threshold guards",
+      "Role-based access control (RBAC), Zod validation, tiered rate limiting, and RAG eval harness"
+    ],
+    highlights: [
+      "Multi-tenant workspaces with Owner, Admin & Member RBAC",
+      "Page-level clickable source citations with similarity scores",
+      "Resumable async background indexing with rate-limit retry handling",
+      "Automated integration tests & RAG evaluation runner"
+    ]
+  },
+  {
     id: "vanlife-rental",
     title: "VanLife Platform",
     subtitle: "Camper Van Rental & Host Portal",
@@ -128,31 +155,6 @@ export const projectsData = [
       "Interactive product details view with scent notes breakdown",
       "Animated cart slide-over with real-time subtotals",
       "Flawless responsive typography across all screen viewports"
-    ]
-  },
-  {
-    id: "react-interactive-games",
-    title: "Interactive Game Hub (Tenzies & Word Guess)",
-    subtitle: "Tactile React State & Dice Mechanics",
-    category: "Interactive Games",
-    featured: false,
-    description: "A suite of fast-paced interactive web games featuring dice locking mechanics, keyboard word guessing, win celebration confetti, and state synchronization.",
-    longDescription: "Demonstrates fundamental React state mastery, algorithmic game trees, accessibility keyboard event handlers, and rewarding micro-interactions. Includes Tenzies dice rolling with freeze states and Assembly word guessing with progressive game-over graphics.",
-    tags: ["React", "Framer Motion", "Algorithms", "Canvas Confetti", "Audio Effects"],
-    liveUrl: "https://tenzies-game-react-beryl.vercel.app",
-    githubUrl: "https://github.com/MhdSinanC/TenziesGame-React-",
-    metric: "Instant state updates & celebratory confetti physics",
-    gradient: "from-yellow-600/20 via-amber-500/10 to-transparent",
-    architecture: [
-      "Immutable array manipulations and win condition detection algorithms",
-      "Dynamic Canvas Confetti physics integration triggered on game completion",
-      "Keyboard and mouse accessibility bindings",
-      "High-score persistence using browser localStorage"
-    ],
-    highlights: [
-      "Tactile 3D-styled dice with freeze and roll animations",
-      "Real-time roll counters and speed timers",
-      "Instant feedback loops with zero re-rendering lag"
     ]
   }
 ];

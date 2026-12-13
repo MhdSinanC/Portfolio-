@@ -150,7 +150,7 @@ export const Projects = () => {
   const [activeFilter, setActiveFilter] = useState('All');
   const [selectedProject, setSelectedProject] = useState(null);
 
-  const filterCategories = ['All', 'Featured', 'Full Stack', 'Frontend / Motion', 'E-Commerce', 'Interactive Games'];
+  const filterCategories = ['All', 'Featured', 'Full Stack', 'Frontend / Motion', 'E-Commerce'];
 
   const filteredProjects = projectsData.filter((project) => {
     if (activeFilter === 'All') return true;
