@@ -24,4 +24,3 @@ export const personalInfo = {
     "Modern frontend ecosystem: React 19, Zustand, Tailwind CSS, Vite, and component systems."
   ]
 };
-
